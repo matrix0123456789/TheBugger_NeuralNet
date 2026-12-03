@@ -7,6 +7,16 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-
+<StackPanel>
+    <Label>
+        Epoch:
+    </Label>
+    <Label Name="EpochLabel"></Label>
+    <Label>Last error</Label>
+    <Label Name="LastErrorLabel"></Label>
+    <TextBox Name="InputTextBox"></TextBox>
+    <Label Name="OutputTextBox"></Label>
+    <Button Click="StartButton_Click">Start</Button>
+</StackPanel>
     </Grid>
 </Window>
